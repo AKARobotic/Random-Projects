@@ -1,0 +1,16 @@
+C:\Users\roman\source\repos\IDK\IDK\bin\Debug\net8.0-windows\IDK.exe
+C:\Users\roman\source\repos\IDK\IDK\bin\Debug\net8.0-windows\IDK.deps.json
+C:\Users\roman\source\repos\IDK\IDK\bin\Debug\net8.0-windows\IDK.runtimeconfig.json
+C:\Users\roman\source\repos\IDK\IDK\bin\Debug\net8.0-windows\IDK.dll
+C:\Users\roman\source\repos\IDK\IDK\bin\Debug\net8.0-windows\IDK.pdb
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.Form1.resources
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.csproj.GenerateResource.cache
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.AssemblyInfoInputs.cache
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.AssemblyInfo.cs
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.csproj.CoreCompileInputs.cache
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.dll
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\refint\IDK.dll
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.pdb
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\IDK.genruntimeconfig.cache
+C:\Users\roman\source\repos\IDK\IDK\obj\Debug\net8.0-windows\ref\IDK.dll

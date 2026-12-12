@@ -1,0 +1,17 @@
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden.Form1.resources
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.Properties.Resources.resources
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.csproj.GenerateResource.cache
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.AssemblyInfoInputs.cache
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.AssemblyInfo.cs
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.csproj.CoreCompileInputs.cache
+C:\Users\roman\source\repos\Jayden\Jayden\bin\Debug\net8.0-windows\Jayden-App.exe
+C:\Users\roman\source\repos\Jayden\Jayden\bin\Debug\net8.0-windows\Jayden-App.deps.json
+C:\Users\roman\source\repos\Jayden\Jayden\bin\Debug\net8.0-windows\Jayden-App.runtimeconfig.json
+C:\Users\roman\source\repos\Jayden\Jayden\bin\Debug\net8.0-windows\Jayden-App.dll
+C:\Users\roman\source\repos\Jayden\Jayden\bin\Debug\net8.0-windows\Jayden-App.pdb
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.dll
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\refint\Jayden-App.dll
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.pdb
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\Jayden-App.genruntimeconfig.cache
+C:\Users\roman\source\repos\Jayden\Jayden\obj\Debug\net8.0-windows\ref\Jayden-App.dll
