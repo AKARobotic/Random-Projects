@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jayden-App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be5bf0d8eafe909fcebfc4423f9ffb7e29e39b69")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jayden-App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jayden-App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
